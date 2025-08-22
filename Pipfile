@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "*"
+psycopg2-binary = "*"
+djangorestframework = "*"
+pydantic = "*"
+pyjwt = "*"
+bcrypt = "*"
+stripe = "*"
+python-dotenv = "*"
+google-auth-oauthlib = "*"
+celery = {extras = ["redis"], version = "*"}
+django-celery-beat = "*"
+reportlab = "*"
+django-cors-headers = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
